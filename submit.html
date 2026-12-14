@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>上传我的答案 · 中级宏观经济学 · 作业与解答</title>
+<meta name="description" content="填写并提交你为本课程习题撰写的解答。">
+<link rel="stylesheet" href="./assets/css/site.css?v=20261121-problems">
+<script>
+window.MathJax = {
+  tex: { inlineMath: [['$', '$'], ['\\(', '\\)']], displayMath: [['$$', '$$'], ['\\[', '\\]']] },
+  options: { skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code', 'x-usd'] },
+  svg: { fontCache: 'global' }
+};
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="site-header__inner">
+    <a class="brand" href="./index.html">
+      <span class="brand__mark">IM</span>
+      <span class="brand__text">中级宏观经济学 · 作业与解答</span>
+    </a>
+    <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="site-nav">目录</button>
+    <nav class="nav" id="site-nav" data-open="false" aria-label="主导航">
+      <div class="nav__search">
+        <input type="search" id="site-search" placeholder="搜索习题 / 解答  ( / )" autocomplete="off" aria-label="搜索习题或解答">
+        <div class="search-results" id="site-search-results" data-open="false" role="listbox"></div>
+      </div>
+      <a class="nav__link" href="./index.html">首页</a>
+      <a class="nav__link" href="./answers.html">全部答案</a>
+      <a class="nav__link nav__cta" href="./submit.html" aria-current="page">上传答案</a>
+      
+    </nav>
+  </div>
+</header>
+<main>
+  <div class="page-head">
+    <div class="page-head__inner">
+      <p class="breadcrumb"><a href="index.html">首页</a><span aria-hidden="true">/</span>上传答案</p>
+      <h1>上传我的答案</h1>
+      <p class="page-head__meta">写下你的推导，公式、图片、代码都可以一起提交。填完后可生成 Markdown。</p>
+    </div>
+  </div>
+  <div class="wrap">
+    <section class="section">
+      <div class="callout callout--note" style="border-left-color:#8a5310;background:#fbf1e2;border-color:#e8d4b4">
+        <h3>接收服务器尚未配置</h3>
+        <p>同学现在可以正常填写表单，但提交时会退回到「生成 Markdown」的方式，附件不能直接上传。老师按 README 的「三步接入接收服务器」填好 Supabase 的两个值并重新构建，即可开启直接上传。</p>
+      </div>
+      <div class="section__head">
+        <h2>提交步骤</h2>
+      </div>
+      <div class="prose">
+        <ol class="steps">
+          <li>
+            <h3>填好下面的表单</h3>
+            <p>选好习题编号并填写姓名，然后填写答案正文或上传附件。正文中的公式可用 LaTeX 写。</p>
+          </li>
+          <li>
+            <h3>把附件拖进来（可选）</h3>
+            <p>作图题的图表、手写推导的照片、PDF、MATLAB / Python / Dynare 代码都可以一起传，20 MB 以内。图片和 PDF 会直接显示在解答里，不需要点开链接；代码、压缩包这类文件仍然给下载链接。</p>
+          </li>
+          <li>
+            <h3>点「提交我的答案」</h3>
+            <p>如果还没有配置接收服务器，可以生成 Markdown 或下载 <code>.md</code> 文件保存答案。</p>
+          </li>
+          <li>
+            <h3>立刻展示</h3>
+            <p>提交成功后，你的解答会出现在对应习题的「同学答案」里，全班都能看到。</p>
+          </li>
+        </ol>
+      </div>
+
+      <div class="section__head" style="margin-top:44px">
+        <h2>答案内容</h2>
+        <span class="section__count"><span class="req">*</span> 为必填</span>
+      </div>
+
+      <div class="callout callout--official" id="f-success" hidden style="border-left:3px solid var(--official);background:#fbfefd;border-color:#cfe0dc">
+        <h3>提交成功</h3>
+        <div id="f-success-body"></div>
+      </div>
+
+      <div class="callout" id="f-editing" hidden style="border-left:3px solid var(--peer);background:#fdf9f2;border-color:#e8d4b4">
+        <h3>正在修改已有提交</h3>
+        <p id="f-editing-info"></p>
+        <button type="button" class="btn btn--outline btn--sm" id="f-cancel-edit">取消修改，改为提交新答案</button>
+      </div>
+
+      <form id="submit-form" novalidate>
+        <div class="form-grid">
+          <div class="field">
+            <label for="f-exercise">习题编号 <span class="req">*</span></label>
+            <select id="f-exercise" name="exercise" required></select>
+            <span class="field__hint">包含全部 11 套作业共 26 道习题。</span>
+            <span class="field__error">请选择你解答的习题。</span>
+          </div>
+
+          <div class="field">
+            <label for="f-name">姓名或昵称 <span class="req">*</span></label>
+            <input type="text" id="f-name" name="name" placeholder="例如：张一鸣 / 匿名" maxlength="40" required>
+            <span class="field__hint">想匿名展示就填「匿名」，真实姓名只对教师可见。</span>
+            <span class="field__error">请填写姓名或昵称。</span>
+          </div>
+
+          <div class="field">
+            <label for="f-note">班级 / 学号（可选）</label>
+            <input type="text" id="f-note" name="affiliation" placeholder="例如：2024 级经济学基地班 2024010234" maxlength="60">
+            <span class="field__hint">仅用于教师核对，不会公开展示。</span>
+          </div>
+
+          <div class="field">
+            <label for="f-tags">标签（可选）</label>
+            <input type="text" id="f-tags" name="tags" placeholder="例如：欧拉方程, 永久收入, 数值求解" maxlength="80">
+            <span class="field__hint">用逗号分隔，方便别人检索。</span>
+          </div>
+
+          <div class="field field--wide">
+            <label for="f-title">解答标题（可选）</label>
+            <input type="text" id="f-title" name="title" placeholder="例如：用跨期预算约束直接求解，比迭代更快" maxlength="90">
+          </div>
+
+          <div class="field field--wide">
+            <label for="f-body">答案正文（有附件时可留空）</label>
+            <span class="field__hint"><strong>正文最多 20,000 个字符。</strong> 较长的解答可以保存为 PDF，在下方作为附件上传。</span>
+            <span class="field__hint">支持 Markdown 与 LaTeX。行内公式 <code>$c_t = y_t - r d_{t-1}$</code>，独立公式用 <code>$$ … $$</code>；<code>- </code> 开头是列表，<code>**加粗**</code> 可以强调关键结论。<strong>本地的 Markdown 可以整段粘进来</strong>：正文里的 <code>![说明](fig_1_11.png)</code> 只要附件里有一份<strong>同名文件</strong>，网站会自动换成你上传的那张图；没有同名附件时，插图位置会提示「图片没能加载」。图片链接也可以直接写完整的 <code>https://</code> 地址。</span>
+            <textarea id="f-body" name="answer" placeholder="第一步，写出家庭的跨期预算约束：&#10;&#10;$$ \sum_{j=0}^{\infty} \frac{c_{t+j}}{(1+r)^j} = (1+r)a_{t-1} + \sum_{j=0}^{\infty} \frac{y_{t+j}}{(1+r)^j} $$&#10;&#10;因为禀赋服从 AR(1) 过程，所以……"></textarea>
+            <span class="field__error">请填写正文或上传附件。正文最多 20,000 个字符。</span>
+          </div>
+
+          <div class="field field--wide">
+            <label>实时预览</label>
+            <div class="preview-pane" id="f-preview" data-empty="true"></div>
+          </div>
+
+          <div class="field field--wide">
+            <label for="f-files">附件（可选）</label>
+            <span class="field__hint" id="f-kept"></span>
+            <div class="dropzone" id="f-dropzone" tabindex="0" role="button" aria-describedby="f-files-hint">
+              <strong>把文件拖到这里，或点击选择</strong>
+              <span id="f-files-hint">支持 PDF、图片（PNG / JPG）、MATLAB / Python / Dynare 代码，单个文件不超过 20 MB。<strong>图片和 PDF 会直接显示在解答里</strong>，其余文件给下载链接；文件名和正文里 <code>![…](…)</code> 写的名字一致时还会自动对上。</span>
+            </div>
+            <input type="file" id="f-files" multiple accept=".pdf,.png,.jpg,.jpeg,.gif,.webp,.m,.py,.mod,.ipynb,.csv,.txt,.md,.docx,.zip" style="display:none">
+            <ul class="file-list" id="f-file-list"></ul>
+          </div>
+        </div>
+
+        <div class="form-actions">
+          <button type="submit" class="btn btn--primary" id="f-submit">生成提交内容</button>
+          <button type="button" class="btn btn--outline" id="f-copy">复制 Markdown</button>
+          <button type="button" class="btn btn--outline" id="f-download">下载 .md</button>
+          <button type="button" class="btn btn--outline" id="f-stash">暂存到本机</button>
+          <span class="form-status" id="form-status" role="status" aria-live="polite"></span>
+        </div>
+
+        <div class="field field--wide" id="f-output-wrap" hidden style="margin-top:22px">
+          <label for="f-output">提交内容（Markdown，可直接粘贴到 GitHub 或邮件里）</label>
+          <textarea id="f-output" readonly spellcheck="false" style="min-height:260px"></textarea>
+        </div>
+      </form>
+
+      <section class="block" id="mine" style="margin-top:52px">
+        <div class="section__head">
+          <h2>我的提交</h2>
+          <p>只保存在这台设备的浏览器里</p>
+          <span class="section__count"><button type="button" class="btn btn--quiet btn--sm" id="f-export">导出为 JSON</button></span>
+        </div>
+        
+        <div id="my-submissions"></div>
+      </section>
+    </div>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="site-footer__inner">
+    <p class="site-footer__note">本网站的解答由课程师生共同贡献，仅供学习交流使用。题目版权归原书作者与出版社所有。</p>
+    <nav><a href="./submit.html">上传答案</a> · <a href="./answers.html">全部答案</a></nav>
+  </div>
+</footer>
+<script>window.SITE_ROOT = ".";</script>
+<script>
+window.SITE_CONFIG = {"repo":"your-name/your-repo","submission":{"backend":"supabase","githubRepo":"","supabase":{"url":"","anonKey":"","table":"submissions","bucket":"answer-uploads","maxFileMb":20,"autoApprove":true}},"stats":{"label":"本学期","start":"2026-09-01","end":"2027-01-15"},"diagnostics":{"cloud":true}};
+window.SEARCH_INDEX = [{"t":"首页 · 中级宏观经济学 · 作业与解答","u":"/index.html","k":"home 首页 索引 章节 solutions","c":"Intermediate Macroeconomics"},{"t":"全部答案","u":"/answers.html","k":"answers 答案墙 全部答案 搜索","c":"浏览所有已收录的同学解答"},{"t":"上传我的答案","u":"/submit.html","k":"submit 上传 提交 表单 upload","c":"把你自己写的解答提交到网站"},{"t":"第 1 套作业 · Homework 1","u":"/chapters/ch01/index.html","xc":"ch01","k":"chapter 1 ch01 Homework 1 第 1 次作业","c":"2 道习题 · 0 题有解答"},{"t":"第 2 套作业 · Homework 2","u":"/chapters/ch02/index.html","xc":"ch02","k":"chapter 2 ch02 Homework 2 第 2 次作业","c":"2 道习题 · 0 题有解答"},{"t":"第 3 套作业 · Homework 3","u":"/chapters/ch03/index.html","xc":"ch03","k":"chapter 3 ch03 Homework 3 第 3 次作业","c":"1 道习题 · 0 题有解答"},{"t":"第 4 套作业 · Homework 4","u":"/chapters/ch04/index.html","xc":"ch04","k":"chapter 4 ch04 Homework 4 第 4 次作业","c":"2 道习题 · 0 题有解答"},{"t":"第 5 套作业 · Homework 5","u":"/chapters/ch05/index.html","xc":"ch05","k":"chapter 5 ch05 Homework 5 第 5 次作业","c":"2 道习题 · 0 题有解答"},{"t":"第 6 套作业 · Homework 6","u":"/chapters/ch06/index.html","xc":"ch06","k":"chapter 6 ch06 Homework 6 第 6 次作业","c":"3 道习题 · 0 题有解答"},{"t":"第 7 套作业 · Homework 7","u":"/chapters/ch07/index.html","xc":"ch07","k":"chapter 7 ch07 Homework 7 第 7 次作业","c":"1 道习题 · 0 题有解答"},{"t":"第 8 套作业 · Homework 8","u":"/chapters/ch08/index.html","xc":"ch08","k":"chapter 8 ch08 Homework 8 第 8 次作业","c":"1 道习题 · 0 题有解答"},{"t":"第 9 套作业 · Homework 9","u":"/chapters/ch09/index.html","xc":"ch09","k":"chapter 9 ch09 Homework 9 第 9 次作业","c":"2 道习题 · 0 题有解答"},{"t":"第 10 套作业 · Homework 10","u":"/chapters/ch10/index.html","xc":"ch10","k":"chapter 10 ch10 Homework 10 第 10 次作业","c":"5 道习题 · 0 题有解答"},{"t":"第 11 套作业 · Practice Midterm Exam","u":"/chapters/ch11/index.html","xc":"ch11","k":"chapter 11 ch11 Practice Midterm Exam 模拟期中考试","c":"5 道习题 · 0 题有解答"},{"t":"习题 1.1 · Two Recession Types","u":"/chapters/ch01/1_1.html","x":"1.1","k":"1.1 1_1 Two Recession Types chapter1 ch01 ","c":"第 1 套作业 第 1 次作业 · 暂无同学答案"},{"t":"习题 1.2 · Unanchoring of Expectations","u":"/chapters/ch01/1_2.html","x":"1.2","k":"1.2 1_2 Unanchoring of Expectations chapter1 ch01 ","c":"第 1 套作业 第 1 次作业 · 暂无同学答案"},{"t":"习题 2.1 · Policy-Signal Expectations","u":"/chapters/ch02/2_1.html","x":"2.1","k":"2.1 2_1 Policy-Signal Expectations chapter2 ch02 ","c":"第 2 套作业 第 2 次作业 · 暂无同学答案"},{"t":"习题 2.2 · Changes in the interest rate along the modified IS curve","u":"/chapters/ch02/2_2.html","x":"2.2","k":"2.2 2_2 Changes in the interest rate along the modified IS curve chapter2 ch02 ","c":"第 2 套作业 第 2 次作业 · 暂无同学答案"},{"t":"习题 3.1 · An Import Tariff Increase","u":"/chapters/ch03/3_1.html","x":"3.1","k":"3.1 3_1 An Import Tariff Increase chapter3 ch03 ","c":"第 3 套作业 第 3 次作业 · 暂无同学答案"},{"t":"习题 4.1 · The QTM","u":"/chapters/ch04/4_1.html","x":"4.1","k":"4.1 4_1 The QTM chapter4 ch04 ","c":"第 4 套作业 第 4 次作业 · 暂无同学答案"},{"t":"习题 4.2 · The Cagan Model and Financial Innovation","u":"/chapters/ch04/4_2.html","x":"4.2","k":"4.2 4_2 The Cagan Model and Financial Innovation chapter4 ch04 ","c":"第 4 套作业 第 4 次作业 · 暂无同学答案"},{"t":"习题 5.1 · Fiscal Deficits and the Inflation Tax I","u":"/chapters/ch05/5_1.html","x":"5.1","k":"5.1 5_1 Fiscal Deficits and the Inflation Tax I chapter5 ch05 ","c":"第 5 套作业 第 5 次作业 · 暂无同学答案"},{"t":"习题 5.2 · Fiscal Deficits and the Inflation Tax II","u":"/chapters/ch05/5_2.html","x":"5.2","k":"5.2 5_2 Fiscal Deficits and the Inflation Tax II chapter5 ch05 ","c":"第 5 套作业 第 5 次作业 · 暂无同学答案"},{"t":"习题 6.1 · The Government's Intertemporal Budget Constraint","u":"/chapters/ch06/6_1.html","x":"6.1","k":"6.1 6_1 The Government's Intertemporal Budget Constraint chapter6 ch06 ","c":"第 6 套作业 第 6 次作业 · 暂无同学答案"},{"t":"习题 6.2 · The Investment Schedule","u":"/chapters/ch06/6_2.html","x":"6.2","k":"6.2 6_2 The Investment Schedule chapter6 ch06 ","c":"第 6 套作业 第 6 次作业 · 暂无同学答案"},{"t":"习题 6.3 · True, False, or Uncertain (TFU)","u":"/chapters/ch06/6_3.html","x":"6.3","k":"6.3 6_3 True, False, or Uncertain (TFU) chapter6 ch06 ","c":"第 6 套作业 第 6 次作业 · 暂无同学答案"},{"t":"习题 7.1 · Lump-Sum Taxes and Government Spending","u":"/chapters/ch07/7_1.html","x":"7.1","k":"7.1 7_1 Lump-Sum Taxes and Government Spending chapter7 ch07 ","c":"第 7 套作业 第 7 次作业 · 暂无同学答案"},{"t":"习题 8.1 · Consumption Taxes","u":"/chapters/ch08/8_1.html","x":"8.1","k":"8.1 8_1 Consumption Taxes chapter8 ch08 ","c":"第 8 套作业 第 8 次作业 · 暂无同学答案"},{"t":"习题 9.1 · An Economy with Financial Constraints and Distortionary Taxes","u":"/chapters/ch09/9_1.html","x":"9.1","k":"9.1 9_1 An Economy with Financial Constraints and Distortionary Taxes chapter9 ch09 ","c":"第 9 套作业 第 9 次作业 · 暂无同学答案"},{"t":"习题 9.2 · Distortionary Taxes and a Balanced-Budget Rule","u":"/chapters/ch09/9_2.html","x":"9.2","k":"9.2 9_2 Distortionary Taxes and a Balanced-Budget Rule chapter9 ch09 ","c":"第 9 套作业 第 9 次作业 · 暂无同学答案"},{"t":"习题 10.1 · True, False, or Uncertain (TFU)","u":"/chapters/ch10/10_1.html","x":"10.1","k":"10.1 10_1 True, False, or Uncertain (TFU) chapter10 ch10 ","c":"第 10 套作业 第 10 次作业 · 暂无同学答案"},{"t":"习题 10.2 · Investment Schedule","u":"/chapters/ch10/10_2.html","x":"10.2","k":"10.2 10_2 Investment Schedule chapter10 ch10 ","c":"第 10 套作业 第 10 次作业 · 暂无同学答案"},{"t":"习题 10.3 · Borrowing Constraints and Consumption Taxes","u":"/chapters/ch10/10_3.html","x":"10.3","k":"10.3 10_3 Borrowing Constraints and Consumption Taxes chapter10 ch10 ","c":"第 10 套作业 第 10 次作业 · 暂无同学答案"},{"t":"习题 10.4 · Dark Matter Versus Return Differentials","u":"/chapters/ch10/10_4.html","x":"10.4","k":"10.4 10_4 Dark Matter Versus Return Differentials chapter10 ch10 ","c":"第 10 套作业 第 10 次作业 · 暂无同学答案"},{"t":"习题 10.5 · xxx points. CA Sustainability","u":"/chapters/ch10/10_5.html","x":"10.5","k":"10.5 10_5 xxx points. CA Sustainability chapter10 ch10 ","c":"第 10 套作业 第 10 次作业 · 暂无同学答案"},{"t":"习题 11.1 · True, False, or Uncertain (TFU)","u":"/chapters/ch11/11_1.html","x":"11.1","k":"11.1 11_1 True, False, or Uncertain (TFU) chapter11 ch11 ","c":"第 11 套作业 模拟期中考试 · 暂无同学答案"},{"t":"习题 11.2 · 15 points. Recoveries: Level Versus Growth Rate","u":"/chapters/ch11/11_2.html","x":"11.2","k":"11.2 11_2 15 points. Recoveries: Level Versus Growth Rate chapter11 ch11 ","c":"第 11 套作业 模拟期中考试 · 暂无同学答案"},{"t":"习题 11.3 · 15 points. Demand Shocks and Monetary Policy","u":"/chapters/ch11/11_3.html","x":"11.3","k":"11.3 11_3 15 points. Demand Shocks and Monetary Policy chapter11 ch11 ","c":"第 11 套作业 模拟期中考试 · 暂无同学答案"},{"t":"习题 11.4 · 15 points. The Cagan Model and Inflation","u":"/chapters/ch11/11_4.html","x":"11.4","k":"11.4 11_4 15 points. The Cagan Model and Inflation chapter11 ch11 ","c":"第 11 套作业 模拟期中考试 · 暂无同学答案"},{"t":"习题 11.5 · 7.5 points The Fiscal Deficit and the Inflation Tax","u":"/chapters/ch11/11_5.html","x":"11.5","k":"11.5 11_5 7.5 points The Fiscal Deficit and the Inflation Tax chapter11 ch11 ","c":"第 11 套作业 模拟期中考试 · 暂无同学答案"}];
+</script>
+<script type="application/json" id="answers-data">{"updated":"","answers":[]}</script>
+<script src="./assets/js/diagnostics.js?v=20261201b"></script>
+<script src="./assets/js/backend.js?v=20261201b"></script>
+<script>window.EXERCISE_CATALOG = [{"id":"1.1","title":"Two Recession Types","chapterId":"ch01","chapterLabel":"第 1 套作业 · 第 1 次作业"},{"id":"1.2","title":"Unanchoring of Expectations","chapterId":"ch01","chapterLabel":"第 1 套作业 · 第 1 次作业"},{"id":"2.1","title":"Policy-Signal Expectations","chapterId":"ch02","chapterLabel":"第 2 套作业 · 第 2 次作业"},{"id":"2.2","title":"Changes in the interest rate along the modified IS curve","chapterId":"ch02","chapterLabel":"第 2 套作业 · 第 2 次作业"},{"id":"3.1","title":"An Import Tariff Increase","chapterId":"ch03","chapterLabel":"第 3 套作业 · 第 3 次作业"},{"id":"4.1","title":"The QTM","chapterId":"ch04","chapterLabel":"第 4 套作业 · 第 4 次作业"},{"id":"4.2","title":"The Cagan Model and Financial Innovation","chapterId":"ch04","chapterLabel":"第 4 套作业 · 第 4 次作业"},{"id":"5.1","title":"Fiscal Deficits and the Inflation Tax I","chapterId":"ch05","chapterLabel":"第 5 套作业 · 第 5 次作业"},{"id":"5.2","title":"Fiscal Deficits and the Inflation Tax II","chapterId":"ch05","chapterLabel":"第 5 套作业 · 第 5 次作业"},{"id":"6.1","title":"The Government's Intertemporal Budget Constraint","chapterId":"ch06","chapterLabel":"第 6 套作业 · 第 6 次作业"},{"id":"6.2","title":"The Investment Schedule","chapterId":"ch06","chapterLabel":"第 6 套作业 · 第 6 次作业"},{"id":"6.3","title":"True, False, or Uncertain (TFU)","chapterId":"ch06","chapterLabel":"第 6 套作业 · 第 6 次作业"},{"id":"7.1","title":"Lump-Sum Taxes and Government Spending","chapterId":"ch07","chapterLabel":"第 7 套作业 · 第 7 次作业"},{"id":"8.1","title":"Consumption Taxes","chapterId":"ch08","chapterLabel":"第 8 套作业 · 第 8 次作业"},{"id":"9.1","title":"An Economy with Financial Constraints and Distortionary Taxes","chapterId":"ch09","chapterLabel":"第 9 套作业 · 第 9 次作业"},{"id":"9.2","title":"Distortionary Taxes and a Balanced-Budget Rule","chapterId":"ch09","chapterLabel":"第 9 套作业 · 第 9 次作业"},{"id":"10.1","title":"True, False, or Uncertain (TFU)","chapterId":"ch10","chapterLabel":"第 10 套作业 · 第 10 次作业"},{"id":"10.2","title":"Investment Schedule","chapterId":"ch10","chapterLabel":"第 10 套作业 · 第 10 次作业"},{"id":"10.3","title":"Borrowing Constraints and Consumption Taxes","chapterId":"ch10","chapterLabel":"第 10 套作业 · 第 10 次作业"},{"id":"10.4","title":"Dark Matter Versus Return Differentials","chapterId":"ch10","chapterLabel":"第 10 套作业 · 第 10 次作业"},{"id":"10.5","title":"xxx points. CA Sustainability","chapterId":"ch10","chapterLabel":"第 10 套作业 · 第 10 次作业"},{"id":"11.1","title":"True, False, or Uncertain (TFU)","chapterId":"ch11","chapterLabel":"第 11 套作业 · 模拟期中考试"},{"id":"11.2","title":"15 points. Recoveries: Level Versus Growth Rate","chapterId":"ch11","chapterLabel":"第 11 套作业 · 模拟期中考试"},{"id":"11.3","title":"15 points. Demand Shocks and Monetary Policy","chapterId":"ch11","chapterLabel":"第 11 套作业 · 模拟期中考试"},{"id":"11.4","title":"15 points. The Cagan Model and Inflation","chapterId":"ch11","chapterLabel":"第 11 套作业 · 模拟期中考试"},{"id":"11.5","title":"7.5 points The Fiscal Deficit and the Inflation Tax","chapterId":"ch11","chapterLabel":"第 11 套作业 · 模拟期中考试"}];</script>
+<script src="./assets/js/site.js?v=20261214-table"></script>
+<script src="./assets/js/submit.js?v=20261118-delete"></script>
+</body>
+</html>

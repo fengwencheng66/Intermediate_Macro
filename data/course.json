@@ -1,0 +1,402 @@
+{
+  "site": {
+    "title": "Intermediate Macroeconomics",
+    "titleZh": "中级宏观经济学 · 作业与解答",
+    "subtitle": "Uribe, Intermediate Macroeconomics — Homework & Solutions",
+    "description": "面向课程的中级宏观经济学习题库：每道作业题都有独立页面，同学不需要注册就能直接上传自己的解答与附件，全班共享。",
+    "repo": "your-name/your-repo",
+    "brandMark": "IM",
+    "unitLabel": "套作业",
+    "stats": {
+      "label": "本学期",
+      "start": "2026-09-01",
+      "end": "2027-01-15"
+    },
+    "diagnostics": {
+      "cloud": true
+    },
+    "showProblemText": true,
+    "submission": {
+      "backend": "supabase",
+      "githubRepo": "",
+      "supabase": {
+        "url": "",
+        "anonKey": "",
+        "table": "submissions",
+        "bucket": "answer-uploads",
+        "maxFileMb": 20,
+        "autoApprove": true
+      }
+    },
+    "homeUrl": "",
+    "coverImage": ""
+  },
+  "chapters": [
+    {
+      "id": "ch01",
+      "number": 1,
+      "title": "Homework 1",
+      "titleZh": "第 1 次作业",
+      "part": "",
+      "partTitle": "",
+      "partTitleZh": "",
+      "summary": "Uribe《Intermediate Macroeconomics》课程作业 1，共 2 道习题。",
+      "exercises": [
+        {
+          "id": "1.1",
+          "slug": "1_1",
+          "title": "Two Recession Types",
+          "tags": [],
+          "problem": "This question is motivated by the discussion in the first class. Consider two countries, A and B. In year 1, GDP per capita in both countries is 100. During normal times, GDP per capita in both countries grows at 2 percent per year. However, in period 2, both countries suffer a recession in which GDP per capita falls by 10 percent. Fortunately, the recession is short-lived. In period 3, country A returns to its normal growth rate, while country B not only returns to its normal growth rate but also recovers its trend level of GDP per capita.\n1. Calculate the levels of GDP per capita in countries A and B in years 2, 3, and 4, by filling out the table. Use the remaining space to explain your calculations.\n    | Year | Country A | Country B |\n    | --- | --- | --- |\n    | 1 |  |  |\n    | 2 |  |  |\n    | 3 |  |  |\n    | 4 |  |  |\n1. Consider the ratio of GDP per capita in country B to that in country A in year 4. Is this ratio equal to 1.10, that is, is GDP per capita in country B 10 percent higher than in country A? Is it equal to 1.10 $\\times$ 1.02, that is, slightly more than 12 percent higher? In any case, explain why.\n1. Suppose instead that, starting in year 3, country A grows at a constant rate $\\gamma > 2\\%$ per year, while country B continues to grow at 2 percent per year. Is it possible for country A to eventually overtake country B in terms of GDP per capita? Explain your answer.",
+          "problemSource": "md",
+          "reference": null
+        },
+        {
+          "id": "1.2",
+          "slug": "1_2",
+          "title": "Unanchoring of Expectations",
+          "tags": [],
+          "problem": "Consider an economy where the Phillips curve is\n$$\n\\hat\\pi = \\beta\\hat\\pi^e + \\kappa\\hat y + \\epsilon^{cp}\n$$\nand the IS curve is\n$$\n\\hat y = -\\gamma(\\hat i - \\hat\\pi^e) + \\epsilon^{d},\n$$\nwhere $\\hat\\pi$ denotes the deviation of inflation from the intended target, $\\hat y$ denotes the deviation of output from full employment, $\\hat\\pi^e$ denotes the deviation of expected inflation from the inflation target, $\\epsilon^{cp}$ is a cost-push shock, and $\\epsilon^{d}$ is a demand shock. Suppose that the central bank's objectives are price stability and full employment. Let $\\beta = 0.5$, $\\kappa = 0.2$, and $\\gamma = 0.3$. Suppose also that there are no shocks buffeting the economy ($\\epsilon^{cp} = \\epsilon^{d} = 0$), but that inflationary expectations are unanchored. Specifically, assume that $\\hat\\pi^e = 1$. Calculate the equilibrium values of $\\hat\\pi$, $\\hat y$, and $\\hat i$ under the following monetary interventions (Show your work and explain the intuition behind your results.):\n1. The central bank does not intervene, $\\hat i = 0$.\n1. The central bank is ultra hawkish and intervenes to ensure that the inflation rate is at its target level, $\\hat\\pi = 0$.\n1. The central bank is ultra dovish and intervenes to ensure full employment, $\\hat y = 0$.\n1. The central bank adopts an intermediate position and intervenes to ensure that the output gap is the mean of the ones that obtain under the ultra dovish and the ultra hawkish stances.\n1. If forced to choose between the central bank that does nothing and the ultra dovish central bank, which does the ultra hawkish central bank prefer? Use a graphical analysis and explain.\n1. If forced to choose between the central bank that does nothing and the ultra hawkish central bank, which does the ultra dovish central bank prefer? How would your answer change if you knew that the welfare function of the ultra dovish central bank is $-\\hat y^2$?\n1. The welfare function of the president of the country is $\\hat y$. Which of the four policy alternatives discussed above does she prefer? Explain.",
+          "problemSource": "md",
+          "reference": null
+        }
+      ]
+    },
+    {
+      "id": "ch02",
+      "number": 2,
+      "title": "Homework 2",
+      "titleZh": "第 2 次作业",
+      "part": "",
+      "partTitle": "",
+      "partTitleZh": "",
+      "summary": "Uribe《Intermediate Macroeconomics》课程作业 2，共 2 道习题。",
+      "exercises": [
+        {
+          "id": "2.1",
+          "slug": "2_1",
+          "title": "Policy-Signal Expectations",
+          "tags": [],
+          "problem": "Consider an economy where the Phillips curve is\n$$\n\\hat\\pi = \\beta\\hat\\pi^e + \\kappa\\hat y + \\epsilon^{cp}\n$$\nand the IS curve is\n$$\n\\hat y = -\\gamma(\\hat i - \\hat\\pi^e) + \\epsilon^{d},\n$$\nwhere $\\hat\\pi$ denotes the deviation of inflation from the intended target, $\\hat y$ denotes the output gap, $\\hat\\pi^e$ denotes the deviation of expected inflation from the inflation target, $\\epsilon^{cp}$ is a cost-push shock, and $\\epsilon^{d}$ is a demand shock. Let $\\gamma = 0.25$, $\\beta = 0.5$, and $\\kappa = 0.75$. Suppose also that there are no cost-push shocks ($\\epsilon^{cp} = 0$), but that the economy is hit by a negative demand shock of 1 percent, that is, $\\epsilon^{d} = -1$. Suppose that the normal nominal interest rate is 3 percent ($\\bar i = 3$) and that the central bank does not respond to the shock ($\\hat i = 0$).\n1. Calculate the equilibrium values of $\\hat\\pi$ and $\\hat y$ under the following two expectation formation hypotheses:\n    1. Expectations are anchored at the inflation target $\\bar\\pi$, that is, $\\hat\\pi^e = 0$.\n    1. Agents form expectations in a policy-signal way. Specifically, people expect that future inflation moves inversely with the nominal interest rate, $\\hat\\pi^e = -\\alpha\\hat i$, with $\\alpha > 0$. Under this expectations formation hypothesis, a higher-than-normal nominal interest rate leads agents to expect lower- than-target inflation (and vice versa). Suppose that $\\alpha = 0.4$.\n1. Provide intuition for any differences in the solution under expectation formation hypotheses (a) and (b).\n1. Now assume that the central bank does intervene to bring the economy as close as possible to full employment ($\\hat y = 0$). Calculate $\\hat i$, $\\hat y$, and $\\hat\\pi$ under the expectation formation hypotheses given in (a) and (b) above.\n1. Provide intuition for any differences in the solution under expectation formation hypotheses (a) and (b) when the government intervenes.",
+          "problemSource": "md",
+          "reference": null
+        },
+        {
+          "id": "2.2",
+          "slug": "2_2",
+          "title": "Changes in the interest rate along the modified IS curve",
+          "tags": [],
+          "problem": "The figure on the next page displays the modified IS curve. State whehter the following statement is true, false, or uncertain and explain: The deviation of the nominal interest rate from its normal value ($\\hat i$) is higher at point $b$ than at point $a$.\n![hw_p561_fig-IS.png](figures/hw_p561_fig-IS.png)",
+          "problemSource": "md",
+          "reference": null
+        }
+      ]
+    },
+    {
+      "id": "ch03",
+      "number": 3,
+      "title": "Homework 3",
+      "titleZh": "第 3 次作业",
+      "part": "",
+      "partTitle": "",
+      "partTitleZh": "",
+      "summary": "Uribe《Intermediate Macroeconomics》课程作业 3，共 1 道习题。",
+      "exercises": [
+        {
+          "id": "3.1",
+          "slug": "3_1",
+          "title": "An Import Tariff Increase",
+          "tags": [],
+          "problem": "Suppose the parameter of the IS curve is $\\gamma = 0.5$, and the parameters of the Phillips curve are $\\beta = 0.75$ and $\\kappa = 0.25$. Suppose that inflationary expectations are anchored. Suppose further that import tariffs increase firms' costs according to $\\epsilon^{cp} = 0.3\\tau$, where $\\epsilon^{cp}$ is the cost-push shock and $\\tau$ is the import tariffrate. Suppose that if the import tariffis transitory, its direct impact on aggregate demand is $\\epsilon^{d} = -0.4\\tau$, where $\\epsilon^{d}$ is a demand shock. If instead the tariffis anticipated, its direct effect on aggregate demand is $\\epsilon^{d} = 0.4\\tau$. Suppose that the central bank is dovish, in the sense that its objective is to keep output as close as possible to full employment ($\\hat y = 0$). Assume that the normal nominal interest rate is 3 percent ($\\bar i = 3$). Calculate the equilibrium values of the output gap ($\\hat y$), the deviation of inflation from its intended target ($\\hat\\pi$), and the deviation of the nominal interest rate from its normal level ($\\hat i$) in response to the imposition of an import tariffof 5 percent ($\\tau = 5$), under the three scenarios listed below. In each case, show your work and provide intuition.\n1. The import tariffis perceived as persistent or permanent.\n1. The tariffis perceived as transitory.\n1. The tariffis anticipated.",
+          "problemSource": "md",
+          "reference": null
+        }
+      ]
+    },
+    {
+      "id": "ch04",
+      "number": 4,
+      "title": "Homework 4",
+      "titleZh": "第 4 次作业",
+      "part": "",
+      "partTitle": "",
+      "partTitleZh": "",
+      "summary": "Uribe《Intermediate Macroeconomics》课程作业 4，共 2 道习题。",
+      "exercises": [
+        {
+          "id": "4.1",
+          "slug": "4_1",
+          "title": "The QTM",
+          "tags": [],
+          "problem": "Indicate whether the following statement is true, false, or uncertain, and explain why. Over the past four decades, the average inflation rate in the United States has been 3 percent, and the average growth rate of real GDP has been 4 percent. According to the Quantity Theory of Money, the Fed must have expanded the money supply at 1 percent.",
+          "problemSource": "md",
+          "reference": null
+        },
+        {
+          "id": "4.2",
+          "slug": "4_2",
+          "title": "The Cagan Model and Financial Innovation",
+          "tags": [],
+          "problem": "Suppose that the demand for money is given by\n$$\n\\frac{M_t^d}{P_t} = (1+i_t)^{-\\eta}\\frac{Y}{\\Gamma_t},\n$$\nwhere $M_t^d$ is the nominal demand for money, $P_t$ is the price level, $i_t$ is the nominal interest rate, $\\eta = 2$ is the interest semielasticity of money demand, $Y$ is real output, and $\\Gamma_t$ is a trend capturing financial innovation. Think of $\\Gamma_t$ as capturing any innovation that allows agents to economize on their money holdings, such as the introduction of ATM machines in the late 1960s, home banking in the early 1980s, or AI-based digital banking tools in the 2020s. Suppose that people have perfect foresight. Suppose further that $Y = 1$, that $\\Gamma_t$ grows at 1 percent, that is, $\\Gamma_{t+1} = 1.01\\Gamma_t$ for $t = 0,1,2,\\ldots$, that $\\Gamma_0 = 1$, that the nominal money supply, denoted $M_t$, grows at 5 percent ($\\mu = 0.05$), that $M_0 = 100$, and that the real interest rate is constant and equal to 3 percent ($r = 0.03$).\n1. Guess that in equilibrium the real money supply, $M_t/P_t$, falls according to\n    $$\n    \\frac{M_{t+1}}{P_{t+1}} = \\frac{M_t/P_t}{1.01},\n    $$\n    for $t = 0,1,2,\\ldots$, that is, the real money supply falls at a constant rate slightly below 1 percent. Given your guess, what is the inflation rate, $\\pi_{t+1}$, in periods $t = 0,1,2,\\ldots$.\n1. Calculate the nominal interest rate, $i_t$, in periods $t = 0,1,2,\\ldots$\n1. Check whether your guess is correct, that is, check whether, given your guess, the real demand for money, $M_t^d/P_t$, grows at the same rate as the real money supply, $M_t/P_t$.\n1. What is the price level in period 0, $P_0$?",
+          "problemSource": "md",
+          "reference": null
+        }
+      ]
+    },
+    {
+      "id": "ch05",
+      "number": 5,
+      "title": "Homework 5",
+      "titleZh": "第 5 次作业",
+      "part": "",
+      "partTitle": "",
+      "partTitleZh": "",
+      "summary": "Uribe《Intermediate Macroeconomics》课程作业 5，共 2 道习题。",
+      "exercises": [
+        {
+          "id": "5.1",
+          "slug": "5_1",
+          "title": "Fiscal Deficits and the Inflation Tax I",
+          "tags": [],
+          "problem": "Suppose that the demand for money is of the form\n$$\nL(i_t,Y) = A Y e^{\\alpha - \\frac{\\gamma i_t}{1+i_t}},\n$$\n$1+i_t$, where $Y$ denotes real income, $i_t$ denotes the nominal interest rate, and $A > 0$, $\\alpha$, and $\\gamma > 1$ are parameters. Suppose that the real fiscal deficit is constant and equal to $DEF$. Suppose that agents have rational expectations and that the central bank expands the money supply at the constant rate $\\mu$, that is\n$$\nM_t = (1+\\mu)M_{t-1},\n$$\nwhere $M_t$ denotes the money supply in period $t$. Finally, suppose that the real interest rate is nil ($r = 0$).\n1. Let $\\mu^*$ be the money growth rate that maximizes the government's inflation-tax revenue. Find $\\mu^*$ as a function of $DEF$, $Y$, $A$, $\\alpha$, and $\\gamma$.\n1. Suppose that $\\mu = \\mu^*$. Suppose that time is measured in years. Suppose further that $A = 1.5$, $\\alpha = 1$, and $\\gamma = 6$. Compute $\\mu^*$. What is the rate of inflation? What is the deficit-to-income ratio $(DEF/Y)$ that can be financed with the inflation tax rate $\\mu^*$?\n1. (Bonus Question 1, not tested in midterm.) Continue to assume that $A = 1.5$, $\\alpha = 1$, and $\\gamma = 6$. Suppose further that the fiscal deficit is 5 percent of GDP ($DEF/Y = 0.05$). Can this level of fiscal imbalance be financed with a finite rate of money creation? If so, let $\\bar\\mu$ be the rate of money growth that finances this level of deficit. Compute $\\bar\\mu$. It might not be possible to find a closed-form solution for $\\bar\\mu$ because the model might be too nonlinear. In this case, use a calculator and proceed as follows: Let $\\mu^{\\mathrm{upper}}$ be an upper bound for $\\bar\\mu$, that is, $\\mu^{\\mathrm{upper}}$ is a money growth rate that finances a deficit-to-GDP ratio larger than 5 percent. Similarly, let $\\mu^{\\mathrm{lower}}$ be a lower bound for $\\bar\\mu$ in the sense that it finances a deficit-to-GDP ratio less than 5 percent. You can start with any pair of bounds. For example, you can use $\\mu^{\\mathrm{upper}}$ = $\\mu^*$ and $\\mu^{\\mathrm{lower}}$ = 0. These picks for $\\mu^{\\mathrm{upper}}$ and $\\mu^{\\mathrm{lower}}$ are two known numbers, since you already computed $\\mu^*$. Then, continue as follows: (a) Set $\\mu^{\\mathrm{try}}$ = ($\\mu^{\\mathrm{upper}}$ + $\\mu^{\\mathrm{lower}}$)/2. This is a number. (b) Compute the inflation-tax revenue as a ratio of GDP associated with $\\mu^{\\mathrm{try}}$, that is $\\frac{\\mu^{\\mathrm{try}}}{1+\\mu^{\\mathrm{try}}}L((1+\\mu^{\\mathrm{try}}r)(1+\\mu^{\\mathrm{try}})-1,Y)/Y$. Call this number $(DEF/Y)^{\\mathrm{try}}$. (c) If $(DEF/Y)^{\\mathrm{try}}$ differs from 5 percent by less than 1 tenth of one percent (i.e., if $|(DEF/Y)^{\\mathrm{try}} - 0.05| < 0.001$, then you found $\\bar\\mu$ and the procedure is completed. (d) Otherwise, if $(DEF/Y)^{\\mathrm{try}} - 0.05 > 0.001$, update the upper bound by setting $\\mu^{\\mathrm{upper}}$ = $\\mu^{\\mathrm{try}}$, and if $(DEF/Y)^{\\mathrm{try}} - 0.05 < -0.001$, update the lower bound by setting $\\mu^{\\mathrm{lower}}$ = $\\mu^{\\mathrm{try}}$. Go to step 3a and perform another round of this procedure.\n1. (Bonus Question 2, not tested in midterm.) Modify the numerical algorithm to find the second money growth rate that finances a deficit of 5 percent of GDP, the one on the 'wrong' side of the Laffer curve.",
+          "problemSource": "md",
+          "reference": null
+        },
+        {
+          "id": "5.2",
+          "slug": "5_2",
+          "title": "Fiscal Deficits and the Inflation Tax II",
+          "tags": [],
+          "problem": "Suppose the demand for money is given by\n$$\nL(i_t, Y) = \\left(0.24 - 0.36\\frac{i_t}{1+i_t}\\right)Y\n$$\nwhere $i_t$ denotes the nominal interest rate, and $Y$ denotes real GDP. GDP is assumed to be constant. Suppose that the real interest rate is zero ($r = 0$) and that agents have perfect foresight.\n1. Find the money growth rate $\\mu$ that maximizes inflation-tax revenue, denoted $\\mu^*$. (Hint: Let $x \\equiv \\frac{\\mu}{1+\\mu}$. First find the value of $x$ that maximizes inflation-tax revenue. Then determine the corresponding value of $\\mu^*$.)\n1. What is the fiscal-deficit-to-GDP ratio, $DEF/Y$, that can be monetized at $\\mu^*$?\n1. Suppose the fiscal-deficit-to-GDP ratio is 2.5 percent. Find the money growth rate $\\mu$ required to monetize this level of fiscal deficit.",
+          "problemSource": "md",
+          "reference": null
+        }
+      ]
+    },
+    {
+      "id": "ch06",
+      "number": 6,
+      "title": "Homework 6",
+      "titleZh": "第 6 次作业",
+      "part": "",
+      "partTitle": "",
+      "partTitleZh": "",
+      "summary": "Uribe《Intermediate Macroeconomics》课程作业 6，共 3 道习题。",
+      "exercises": [
+        {
+          "id": "6.1",
+          "slug": "6_1",
+          "title": "The Government's Intertemporal Budget Constraint",
+          "tags": [],
+          "problem": "Consider a 2-period economy. The government levies lump-sum taxes $T_1$ and $T_2$ in periods 1 and 2. Suppose that $T_2 = 2.1$. Government spending is $G_1 = 3$ and $G_2 = 1$. The initial level of debt is nil ($B_0 = 0$), and the interest rate in period 1 is 10 percent ($r_1 = 0.1$).\n1. Calculate $T_1$. What is the primary deficit in period 1? (Additional spece if needed.)\n1. Calculate the level of public debt in period 1, $B_1$. Explain why its sign makes sense.\n1. What is the (overall) fiscal deficit in period 2?\n1. Suppose now that the government decides to balance the primary deficit in period 1. What is the new value of the public debt in period 1, $B_1$? What is the new fiscal deficit in period 2? Explain the intuition behind your result.",
+          "problemSource": "md",
+          "reference": null
+        },
+        {
+          "id": "6.2",
+          "slug": "6_2",
+          "title": "The Investment Schedule",
+          "tags": [],
+          "problem": "Suppose that the firm's production function is of the form\n$$\nf(I_1) = A I_1^{\\alpha}\n$$\nwhere A > 0 and $\\alpha \\in (0,1)$ are parameters. Let $r_1$ denote the real interest rate in period 1.\n1. Derive the investment schedule. Show your work.\n1. The parameter $A$ measures the level of technological progress. Technological innovations cause $A$ to increase. Suppose that $A$ increases to $A' > A$. Using a graph, show how this technological improvement affects the investment schedule. (Additional spece, if needed.) The following exercise will not be graded, but will be discussed in recitations and office hours.",
+          "problemSource": "md",
+          "reference": null
+        },
+        {
+          "id": "6.3",
+          "slug": "6_3",
+          "title": "True, False, or Uncertain (TFU)",
+          "tags": [],
+          "problem": "State whether the following statements are true, false, or uncertain and explain.\n1. Consider a 2-period economy. The initial public debt is zero ($B_0 = 0$). The primary deficit is zero in both periods. This government satisfies its intertemporal budget constraint.\n1. Consider a 2-period economy. The initial public debt is zero ($B_0 = 0$). The government runs primary surpluses in both periods. This government does not satisfy its intertemporal budget constraint.\n1. If the real interest rate in period 1 is zero ($r_1 = 0$), then the firm's optimal level of investment in period 1 is infinite ($I_1 \\to \\infty$).",
+          "problemSource": "md",
+          "reference": null
+        }
+      ]
+    },
+    {
+      "id": "ch07",
+      "number": 7,
+      "title": "Homework 7",
+      "titleZh": "第 7 次作业",
+      "part": "",
+      "partTitle": "",
+      "partTitleZh": "",
+      "summary": "Uribe《Intermediate Macroeconomics》课程作业 7，共 1 道习题。",
+      "exercises": [
+        {
+          "id": "7.1",
+          "slug": "7_1",
+          "title": "Lump-Sum Taxes and Government Spending",
+          "tags": [],
+          "problem": "Consider a two-period economy. Households preferences are described by the utility function $\\ln C_1 + \\ln C_2$, where $C_1$ denotes consumption in period 1 and $C_2$ denotes consumption in period 2. In period 1, households receive an endowment $Y_1 = 50$. In period 2, households receive profits from firms that they own, denoted $\\Pi_2$. Households pay lump-sum taxes $T_1$ and $T_2$ in periods 1 and 2, respectively, and can save or borrow at the interest rate $r_1$. Firms borrow funds in period 1 to invest $I_1$ units of goods in physical capital. In period 2, firms produce output using the technology\n$$\n\\text{output in period 2} = 10\\sqrt{I_1}\n$$\nand pay back their loans. Firms maximize profits and distribute them to households. The government levies lump-sum taxes to households in the amounts $T_1$ and $T_2$ in periods 1 and 2, respectively. Taxes in period 1 equal 1 ($T_1 = 1$). The government consumes $G_1 = 2$ units of goods in period 1 and $G_2 = 0$ in period 2.\n1. Derive the investment schedule, $I_1 = I(r_1)$ and profits, $\\Pi(r_1)$.\n1. The saving schedule was derived in class. Evaluate it using the numerical values of $Y_1$, $G_1$, and $G_2$, together with the profit function $\\Pi(r_1)$ derived in the previous question. This should yield a function of the interest rate $r_1$ alone.\n1. Find the equilibrium interest rate, $r_1$, investment, $I_1$ and consumption in period 1, $C_1$. Your answer should be three numbers. Show your work.\n1. Suppose now the government embarks on a massive spending program in period 1. As a result we now have $G_1 = 23$. Find the new equilibrium levels of the interest rate, investment, and consumption in period 1. Provide intuition.",
+          "problemSource": "md",
+          "reference": null
+        }
+      ]
+    },
+    {
+      "id": "ch08",
+      "number": 8,
+      "title": "Homework 8",
+      "titleZh": "第 8 次作业",
+      "part": "",
+      "partTitle": "",
+      "partTitleZh": "",
+      "summary": "Uribe《Intermediate Macroeconomics》课程作业 8，共 1 道习题。",
+      "exercises": [
+        {
+          "id": "8.1",
+          "slug": "8_1",
+          "title": "Consumption Taxes",
+          "tags": [],
+          "problem": "Consider a two-period economy. Households preferences are described by the utility function $\\ln C_1 + \\ln C_2$, where $C_1$ denotes consumption in period 1 and $C_2$ denotes consumption in period 2. In period 1, households receive an endowment $Y_1 = 4$. In period 2, households receive profits from firms that they own, denoted $\\Pi_2$. Households pay consumption taxes in periods 1 and 2. The consumption tax rates are denoted $\\tau_1$ and $\\tau_2$. The consumption tax rate in period 1 is 25 percent ($\\tau_1 = 0.25$). Government spending is 1 in period 1 and 0.2 in period 2 ($G_1 = 1$ and $G_2 = 0.2$). The government and households can borrow or lend at the interest rate $r_1$. Firms borrow funds in period 1 at the interest rate $r_1$ to invest $I_1$ units of goods in physical capital. In period 2, firms produce output using the technology\n$$\n\\text{output in period 2} = 2\\sqrt{I_1}\n$$\nand pay back their loans. Firms maximize profits and distribute them to households.\n1. Calculate the equilibrium interest rate, $r_1$, investment, $I_1$, consumption in periods 1 and 2, $C_1$ and $C_2$, and the consumption tax rate in period 2, $\\tau_2$. Show your work.\n1. Suppose now that the government cuts the consumption tax rate in period 1, $\\tau_1$, from 25 percent to 20 percent. Calculate the equilibrium values of $r_1$, $I_1$, $C_1$, $C_2$, and $\\tau_2$. Provide Intuition.",
+          "problemSource": "md",
+          "reference": null
+        }
+      ]
+    },
+    {
+      "id": "ch09",
+      "number": 9,
+      "title": "Homework 9",
+      "titleZh": "第 9 次作业",
+      "part": "",
+      "partTitle": "",
+      "partTitleZh": "",
+      "summary": "Uribe《Intermediate Macroeconomics》课程作业 9，共 2 道习题。",
+      "exercises": [
+        {
+          "id": "9.1",
+          "slug": "9_1",
+          "title": "An Economy with Financial Constraints and Distortionary Taxes",
+          "tags": [],
+          "problem": "Consider a two-period economy in which, due to a malfunctioning financial sector, households are unable to borrow or lend ($S_1^p = 0$). Suppose that in period 1 income is given by $Y_1 = 3$. The government levies consumption taxes in periods 1 and 2. The consumption tax rate in period 1 is 50 percent ($\\tau_1 = 0.5$). Government spending in periods 1 and 2 is given by $G_1 = 0.4$ and $G_2 = 0.36$. Suppose that output is produced with the production function\n$$\n\\text{Output in period 2} = 1.16 I_1 - 0.1 I_1^2\n$$\n1. Calculate investment in period 1 ($I_1$), the interest rate ($r_1$), consumption in periods 1 and 2 ($C_1$ and $C_2$), and the consumption tax rate in period 2, $\\tau_2$ (note that if $\\tau_2 < 0$, then the government is subsidizing consumption in period 2).\n1. Suppose the household's utility function is of the form $\\ln C_1 + \\ln C_2$. At the given value of $\\tau_1$ and the values of $\\tau_2$ and $r_1$ you obtained in the previous question, how much would the household consume in periods 1 and 2 if it were not financially constrained? Provide intuition. Hint: This question does not ask you to compute the equilibrium without financial constraints, but only the optimal level of consumption without such constraints, given the values of $r_1$, $\\tau_1$, and $\\tau_2$ obtained in the previous question. If needed to compute $C_1$ and $C_2$, use the value for profits corresponding to the previous question.",
+          "problemSource": "md",
+          "reference": null
+        },
+        {
+          "id": "9.2",
+          "slug": "9_2",
+          "title": "Distortionary Taxes and a Balanced-Budget Rule",
+          "tags": [],
+          "problem": "Consider a two-period economy in which the government levies a consumption tax and follows a balanced-budget rule. Let $\\tau_1$ and $\\tau_2$ be the consumption tax rates in periods 1 and 2. Suppose that the consumption tax rate in period 1 is 10 percent ($\\tau_1 = 0.1$) and that government spending is $G_1 = 1$ in period 1 and $G_2 = 0.8$ in period 2. Suppose that in period 1 households receive an endowment $Y_1 = 15$.\n1. Calculate the equilibrium values of period-1 consumption, $C_1$, period-1 saving, $S_1$, and period-1 investment, $I_1$.\n1. Firms produce output in period 2 using the technology\n    $$\n    \\text{Output in period 2} = 4.4\\sqrt{I_1}.\n    $$\n    Find the real interest rate, $r_1$.\n1. Find consumption in period 2, $C_2$, and the consumption tax rate in period 2, $\\tau_2$.",
+          "problemSource": "md",
+          "reference": null
+        }
+      ]
+    },
+    {
+      "id": "ch10",
+      "number": 10,
+      "title": "Homework 10",
+      "titleZh": "第 10 次作业",
+      "part": "",
+      "partTitle": "",
+      "partTitleZh": "",
+      "summary": "Uribe《Intermediate Macroeconomics》课程作业 10，共 5 道习题。",
+      "exercises": [
+        {
+          "id": "10.1",
+          "slug": "10_1",
+          "title": "True, False, or Uncertain (TFU)",
+          "tags": [],
+          "problem": "State whether the following statements are true, false, or uncertain and explain.\n1. (TFU, xxx points.) Suppose that government spending and lump-sum taxes increase by 100 (that is, $\\Delta G_1 = \\Delta T_1 = 100$). This fiscal policy leaves the primary fiscal deficit unchanged, but is likely to cause an increase in the interest rate ($\\Delta r$ > 0) and a contraction in investment ($\\Delta I_1$ < 0). $I_1$ and invests 4 units in period 1 ($I_1 = 4$). The real interest rate is 0 ($r_1 = 0$). This firm makes zero profits. $I_1$ that invests 4 units in period 1 ($I_1 = 4$), with the real interest rate equal to 0 ($r_1 = 0$). This firm is investing the optimal amount.\n1. (TFU, xxx points.) Suppose that half of the population lives for only one period and the other half is borrowing constrained. If the government cuts lump-sum taxes by 1 in period 1, then all households increases consumption by 1 in period 1.\n1. (TFU, xxx points.) All else equal, an appreciation of the U.S. dollar is likely to reduce its net international investment position ($NIIP$) through valuation effects.\n1. (TFU, xxx points.) According to the Dark Matter hypothesis, the Chinese statistics overestimate the level of China's net international investment position ($NIIP$).\n1. (TFU, xxx points.) Saving and investment are stock variables, but the difference between saving and investment (the current account) is a flow variable.",
+          "problemSource": "md",
+          "reference": null
+        },
+        {
+          "id": "10.2",
+          "slug": "10_2",
+          "title": "Investment Schedule",
+          "tags": [],
+          "problem": "Consider a 2-period closed economy model with production. Suppose firms borrow in period 1 at the interest rate $r_1$ to finance investment in physical capital, $I_1$, which becomes productive in period 2. The production function in period 2 is given by $\\frac{1}{\\alpha}I_1^{\\alpha}$.\n1. (xxx points.) For what range of values of $\\alpha$ is the production function nonnegative and increasing in $I_1$?\n1. (xxx points.) For what range of values of $\\alpha$ is the marginal product of capital diminishing in $I_1$?\n1. (xxx points.) For the remainder of this exercise assume that $\\alpha$ is such that the production function is strictly increasing and the marginal product is diminishing. State the firm's profit-maximization problem.\n1. (xxx points.) Find the investment schedule, $I(r_1)$.\n1. (xxx points.) Show that the investment schedule is decreasing.",
+          "problemSource": "md",
+          "reference": null
+        },
+        {
+          "id": "10.3",
+          "slug": "10_3",
+          "title": "Borrowing Constraints and Consumption Taxes",
+          "tags": [],
+          "problem": "Consider a two-period economy in which households face the borrowing constraint $S_1^p \\geq 0$. Suppose that the constraint is binding. In period 1, the household receives an exogenous endowment of goods $Y_1 = 50$, and the government levies a proportional tax on consumption at the rate $\\tau_1 = 0.25$ and has expenditures in goods and services in the amount $G_1 = 2$. Firms borrow in period 1 at the interest rate $r$ and use the funds to invest in physical capital, denoted $I_1$. Investment becomes productive in period 2. The investment schedule is\n$$\nI_1 = \\frac{12.5}{(1+r)^2}.\n$$\n1. (xxx points.) Calculate private consumption in period 1 ($C_1$), government saving in period 1 ($S_1^g$), and national saving in period 1 ($S_1$).\n1. (xxx points.) Calculate the equilibrium real interest rate ($r$).",
+          "problemSource": "md",
+          "reference": null
+        },
+        {
+          "id": "10.4",
+          "slug": "10_4",
+          "title": "Dark Matter Versus Return Differentials",
+          "tags": [],
+          "problem": "Suppose net investment income is $NII = 300$, the net international investment position is $NIIP = -2000$, the international liability position is $L = 5000$, and the interest rate on international liabilities is 4 percent ($r_L = 0.04$).\n1. (xxx points.) Economic consultant Jim Taylor, a strong advocate of the return differential hypothesis, maintains that the rate of return on the country's international assets, denoted $r_A$, is different from the return on its net international liabilities, $r_L$. Find the value of $r_A$ consistent with Taylor's view.\n1. (xxx points.) Economist Carol Powell does not support the idea of return differentials. Instead, she defends the dark matter hypothesis. Specifically, she believes that $A$ is not accurately recorded and that the rate of return is 4 percent on both $A$ and $L$. Calculate the amount of dark matter and the 'true' international asset position, which we will denote $TA$, consistent with Powell's view.",
+          "problemSource": "md",
+          "reference": null
+        },
+        {
+          "id": "10.5",
+          "slug": "10_5",
+          "title": "xxx points. CA Sustainability",
+          "tags": [],
+          "problem": "Consider a two-period open economy. Suppose that the initial net asset position of the country is $-1$ ($B_0 = -1$) and that the net asset position in period 1 is 2 ($B_1 = 2$). Suppose further that the interest rate is 10 percent ($r = 0.1$). Find the trade balance and the current account in periods 1 and 2 ($TB_1$, $CA_1$, $TB_2$, and $CA_2$).",
+          "problemSource": "md",
+          "reference": null
+        }
+      ]
+    },
+    {
+      "id": "ch11",
+      "number": 11,
+      "title": "Practice Midterm Exam",
+      "titleZh": "模拟期中考试",
+      "part": "",
+      "partTitle": "",
+      "partTitleZh": "",
+      "summary": "Uribe《Intermediate Macroeconomics》课程模拟期中考试，共 5 道习题。",
+      "exercises": [
+        {
+          "id": "11.1",
+          "slug": "11_1",
+          "title": "True, False, or Uncertain (TFU)",
+          "tags": [],
+          "problem": "State whether the following statements are True, False, or Uncertain, and explain why. No points will be given to answers without explanation.\n1. (TFU. 3.75 points. Shifts in the IS Curve.) Suppose that initially $\\hat i = \\hat\\pi^e = \\epsilon^d = 0$. Suppose that the economy suffers a negative demand shock of size -1 percentage point (that is, $\\epsilon^{d} = -1$). This causes the IS curve to shift to the left. If the central bank wishes to restore the IS curve to its initial position, it will have to cut the interest rate by 1 percentage point (that is, it will have to set $\\hat i = -1$).\n1. (TFU. 3.75 points. Price Stickiness and the Phillips Curve.) Suppose that when $\\hat y = 1$, the Phillips curve implies that $\\hat\\pi = 1$. Suppose now that prices become stickier. If $\\hat y = 1$, then the Phillips curve must now imply that $\\hat\\pi > 1$.\n1. (TFU. 3.75 points. Unanchored expectations.) A fall in expected inflation $\\hat\\pi^e < 0$, if the government does not intervene, causes unemployment and a fall in inflation.\n1. (TFU. 3.75 points. Room for Interest Rate Cuts.) Suppose that the normal real interest rate is 4 percent ($\\bar r = 4$), that the inflation target is 2 percent ($\\bar\\pi = 2$), and that the deviation of the interest rate from target is -1 percent ($\\hat i = -1$). Then, the central bank can cut the interest rate by at most 1 percentage point without violating the zero lower bound (ZLB).\n1. (TFU. 3.75 points. The QTM) Paraguay's GDP grows at 2 percent per year on average. The government has an inflation target of 2 percent per year. An advisor suggests that the central bank should expand the money supply on average at 2 percent per year. According to the Quantity Theory of Money ( QTM), this piece of advise is correct.\n1. NOT RELEVANT FOR 2026 (TFU.3.75 points. The Baumol-Tobin Money Demand Model.) Chase Bank removed the ATM machine located in the lobby of Susan's building. The Baumol-Tobin model of money demand predicts that Susan's demand for money will go up.",
+          "problemSource": "md",
+          "reference": null
+        },
+        {
+          "id": "11.2",
+          "slug": "11_2",
+          "title": "15 points. Recoveries: Level Versus Growth Rate",
+          "tags": [],
+          "problem": "The following table pertains to two hypothetical economies, A and B:\n*Quarterly Growth Rate of GDP per Capita*\n\n| Time Period | A | B |\n| --- | --- | --- |\n| 1950:Q1 to 2024:Q1 (average) | 3 | 3 |\n| 2024:Q1 to 2024:Q2 | -10 | -10 |\n| 2024:Q2 to 2024:Q3 |  |  |\n| 2024:Q3 to 2024:Q4 |  |  |\nIn economy A, the level of GDP per capita recovered its trend path in 2024:Q3. In economy B the growth rate of GDP per capita recovered its trend path in 2024:Q3. Fill in the blanks in the table for 2024:Q3 and 2024:Q4 for economies A and B (four numbers). Briefly explain.",
+          "problemSource": "md",
+          "reference": null
+        },
+        {
+          "id": "11.3",
+          "slug": "11_3",
+          "title": "15 points. Demand Shocks and Monetary Policy",
+          "tags": [],
+          "problem": "Consider an economy where the Phillips curve is\n$$\n\\hat\\pi = \\beta\\hat\\pi^e + \\kappa\\hat y + \\epsilon^{cp}\n$$\nand the IS curve is\n$$\n\\hat y = -\\gamma(\\hat i - \\hat\\pi^e) + \\epsilon^{d},\n$$\nwhere $\\hat\\pi$ denotes the deviation of inflation from the intended target, $\\hat y$ denotes the deviation of output from full employment, $\\hat\\pi^e$ denotes the deviation of expected inflation from the inflation target, $\\epsilon^{cp}$ is a cost-push shock, and $\\epsilon^{d}$ is a demand shock. Let $\\beta = 0.75$, $\\gamma = 0.25$, $\\kappa = 0.3$. Suppose that there are no cost-push shocks ($\\epsilon^{cp} = 0$), that inflationary expectations are anchored ($\\hat\\pi^e = 0$), and that the normal level of the nominal interest rate is 5 percent ($\\bar i = 5$). Suppose that the economy suffers a negative demand shock of 1 percent ($\\epsilon^{d} = -1$). Before the shock, the nominal interest rate was at its normal level ($i = \\bar i$). In response to the adverse demand disturbance, the central bank lowers the interest rate to 3 percent ($i = 3$).\n1. Find the equilibrium values of $\\hat\\pi$ and $\\hat y$ under the central bank's response. Is it sufficient to fully achieve the dual goal of price stability and full employment?\n1. If your answer to the previous question is no, what would be your advise for the level of the nominal interest rate? Show your work.",
+          "problemSource": "md",
+          "reference": null
+        },
+        {
+          "id": "11.4",
+          "slug": "11_4",
+          "title": "15 points. The Cagan Model and Inflation",
+          "tags": [],
+          "problem": "Consider a money demand function $L(i_t,Y_t)$, where $Y_t$ denotes output and $i_t$ denotes the nominal interest rate. Suppose that the nominal interest rate is constant at 3 percent ($i_t = 0.03$) for $t = 0,1,2,\\ldots$, and that output is 100 ($Y_t = 100$) for $t = 0,1,2,\\ldots$. Suppose further that the money supply, $M_t$, grows at 1 percent per period ($M_{t+1} = (1+0.01)M_t$) for $t = 0,1,2,\\ldots$.\n1. What is the inflation rate in periods $t = 1,2,3,\\ldots$? To answer this question, do you need to make any assumptions about how inflation expectations are formed? Explain.\n1. Assuming that agents have perfect foresight, what is the real interest rate for $t = 1,2,\\ldots$?",
+          "problemSource": "md",
+          "reference": null
+        },
+        {
+          "id": "11.5",
+          "slug": "11_5",
+          "title": "7.5 points The Fiscal Deficit and the Inflation Tax",
+          "tags": [],
+          "problem": "Suppose the demand for real money balances is of the form\n$$\n\\frac{M_t^d}{P_t} = \\frac{Y}{1+i_t}\n$$\nwhere $M_t^d$ is the demand for nominal money balances in year $t$, $P_t$ is the price level in year $t$, $i_t$ is the nominal interest rate in year $t$, and $Y$ is real output assumed to be constant and equal to 1. Suppose that the money growth rate, denoted $\\mu$, is constant and equal to 70 percent per year, so that $M_t = 1.7 M_{t-1}$, for $t = 0,1,2,\\ldots$, where $M_t$ denotes the nominal money supply in year $t$. Assume further that the real interest rate, denoted $r$, is 4 percent per year, that the real fiscal deficit, denoted $DEF$, is constant, and that the government has exhausted its ability to finance it issuing debt. Finally, suppose people have rational expectations. Calculate the real fiscal deficit, $DEF$, that the government is financing with the inflation tax.",
+          "problemSource": "md",
+          "reference": null
+        }
+      ]
+    }
+  ]
+}
